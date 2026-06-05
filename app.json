@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "lista-pokemon",
-    "slug": "lista-pokemon",
+    "name": "aulafetch",
+    "slug": "aulafetch",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
